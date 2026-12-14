@@ -1,2 +1,3 @@
 # Machine-Learning
 This particular repository contains Python codes by using libraries like NumPy, Pandas, Matplotlib, Sea born, scikit-learn and many more........................
+To install any package, you need to run:- python -m pip install <package_name> 
